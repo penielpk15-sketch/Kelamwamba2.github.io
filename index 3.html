@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biographie de Kela Mwamba Tevodie</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+            background: linear-gradient(135deg, #eef2ff, #e0f7fa);
+            margin: 0;
+            padding-top: 80px;
+            color: #333;
+            transition: background 0.4s, color 0.4s;
+        }
+
+        /* MODE SOMBRE */
+        body.dark {
+            background: #0f172a;
+            color: #e5e7eb;
+        }
+
+        body.dark p,
+        body.dark table {
+            background-color: #1e293b;
+            color: #e5e7eb;
+        }
+
+        body.dark th {
+            background-color: #334155;
+        }
+
+        /* NAVIGATION */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: #1e3a8a;
+            padding: 15px;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .toggle-dark {
+            background: white;
+            border: none;
+            padding: 6px 10px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* CONTENU */
+        body > * {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1e3a8a;
+            text-decoration: underline;
+            margin: 40px 0 20px;
+        }
+
+        body.dark h1 {
+            color: #93c5fd;
+        }
+
+        h2, h5 {
+            text-align: center;
+        }
+
+        h2 { color: #2563eb; }
+        h5 { color: #0f766e; font-size: 18px; }
+
+        p {
+            background-color: white;
+            padding: 20px;
+            border-radius: 14px;
+            line-height: 1.7;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+            margin-bottom: 30px;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+            max-width: 300px;
+            margin: 20px auto;
+            border-radius: 18px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            margin: 30px 0;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #2563eb;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f1f5f9;
+        }
+
+        /* ANIMATION AU SCROLL */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: 1s;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+            table {
+                display: block;
+                overflow-x: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- MENU -->
+<nav>
+    <div>
+        <a href="#accueil">Accueil</a>
+        <a href="#etude">Études</a>
+        <a href="#foi">Foi</a>
+        <a href="#ambitions">Ambitions</a>
+        <a href="#tableau">Tableau</a>
+    </div>
+    <button class="toggle-dark" onclick="toggleDarkMode()">🌙</button>
+</nav>
+
+<h1 id="accueil" class="reveal">Bienvenu sur mon site personnel</h1>
+
+<h2 class="reveal">A propos de moi !</h2>
+<img src="t1.jpeg" class="reveal"> 
+
+<p class="reveal">
+Je m’appelle Kela Mwamba Tevodie, je suis né le 29 novembre 2007 à Lubumbashi, en RDC.<br>
+J’ai grandi dans cette ville dynamique, connue pour son commerce et sa diversité culturelle.<br>
+Pendant mon enfance, j’étais entouré de ma famille qui m’a beaucoup soutenu et appris des valeurs importantes comme le respect,
+le travail et la discipline.
+</p>
+
+<h1 id="etude" class="reveal">Mon niveau d'étude</h1>
+<img src="t2.jpeg" class="reveal">
+
+<p class="reveal">
+Très tôt, j’ai compris que l’éducation était la clé pour construire mon avenir.<br>
+Plus tard, cela m’a conduit à étudier au lycée Tuendelee.
+</p>
+
+<h1 id="foi" class="reveal">Ma vie chretienne</h1>
+<img src="t3.jpeg" class="reveal">
+
+<p class="reveal">
+Ma vie chrétienne est au cœur de mon identité et de mon cheminement personnel.
+</p>
+
+<h1 id="ambitions" class="reveal">Mes ambitions</h1>
+<img src="t4.jpeg" class="reveal">
+
+<p class="reveal">
+Mes ambitions sont de réussir dans mes études et de devenir un ingénieur capable d’apporter des solutions utiles à ma société.
+</p>
+
+<h1 class="reveal">Moi aujourd'hui</h1>
+<img src="T5.jpeg" class="reveal">
+
+<p class="reveal">
+Ce portfolio est le reflet de mon évolution, de ma passion et de ma vision !
+</p>
+
+<h1 id="tableau" class="reveal">TABLEAU A 16 LIGNES ET 5 COLONNES</h1>
+
+<table class="reveal">
+<tr>
+<th>Numéro</th><th>Colonne 1</th><th>Colonne 2</th><th>Colonne 3</th><th>Colonne 4</th>
+</tr>
+<tr><td>1</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>2</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>3</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>4</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>6</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>7</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>8</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>9</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>10</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>11</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>12</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>13</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>14</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>15</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>16</td><td></td><td></td><td></td><td></td></tr>
+</table>
+
+<script>
+    function toggleDarkMode() {
+        document.body.classList.toggle("dark");
+    }
+
+    function revealOnScroll() {
+        let reveals = document.querySelectorAll(".reveal");
+        reveals.forEach(el => {
+            let windowHeight = window.innerHeight;
+            let elementTop = el.getBoundingClientRect().top;
+            if (elementTop < windowHeight - 100) {
+                el.classList.add("active");
+            }
+        });
+    }
+
+    window.addEventListener("scroll", revealOnScroll);
+    revealOnScroll();
+</script>
+<h4>kelamwambatevodie</h4>
+</body>
+</html>
